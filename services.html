@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1"><title>More Services | SiteFlow Solutions</title><meta property="og:title" content="SiteFlow Solutions | Websites for local businesses"><meta property="og:description" content="Fast, modern websites, live in 48 hours. $105 CAD build, $29/month care plan. Upgrades for existing websites from $49 CAD."><meta property="og:url" content="https://siteflowsolutions.github.io/"><meta name="theme-color" content="#05050b"><meta name="description" content="SiteFlow Solutions builds fast, modern, mobile-ready websites for local businesses. Live in 48 hours. $105 CAD build, $29/month CAD care plan."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 50 50%27%3E%3Cpath d=%27M25 3 45 14.5v21L25 47 5 35.5v-21z%27 fill=%27%2305050b%27 stroke=%27%238b6bff%27 stroke-width=%273%27/%3E%3Cpath d=%27M16 20h18M16 26h12M16 32h18%27 stroke=%27%2300e0b8%27 stroke-width=%273.5%27 stroke-linecap=%27round%27/%3E%3C/svg%3E"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Roboto,sans-serif;background:#05050b;color:#f4f4ff;min-height:100dvh;display:flex;justify-content:center;align-items:center;padding:14px;overflow:hidden;position:relative}
+/* depth: glowing orbs + perspective grid */
+.orb{position:fixed;border-radius:50%;filter:blur(60px);opacity:.55;z-index:0;animation:drift 12s ease-in-out infinite alternate}
+.o1{width:320px;height:320px;background:#6a3bff;top:-120px;right:-110px}
+.o2{width:260px;height:260px;background:#00e0b8;bottom:-90px;left:-110px;opacity:.35;animation-delay:-6s}
+@keyframes drift{to{transform:translate(-30px,40px) scale(1.15)}}
+.grid{position:fixed;left:-50%;right:-50%;bottom:-10%;height:55%;z-index:0;
+ background-image:linear-gradient(#8b6bff33 1px,transparent 1px),linear-gradient(90deg,#8b6bff33 1px,transparent 1px);background-size:38px 38px;
+ transform:perspective(420px) rotateX(62deg);transform-origin:top;mask-image:linear-gradient(to bottom,transparent,#000 40%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 40%,transparent);animation:gridmove 4s linear infinite}
+@keyframes gridmove{to{background-position:0 38px}}
+.star{position:fixed;width:2px;height:2px;background:#fff;border-radius:50%;z-index:0;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+.w{position:relative;z-index:1;max-width:420px;width:100%;display:flex;flex-direction:column;gap:12px}
+.b{display:flex;align-items:center;gap:8px;font-weight:800;font-size:13px;letter-spacing:2.5px;color:#c9bdff}
+.lg{width:26px;height:26px;border-radius:8px;background:conic-gradient(from 0deg,#8b6bff,#00e0b8,#8b6bff);display:grid;place-items:center;color:#05050b;font-size:13px;box-shadow:0 0 16px #8b6bff99}
+.hx{filter:drop-shadow(0 0 8px #8b6bffaa);flex:none}.nm{display:flex;flex-direction:column;line-height:1.05}.nm b{font-size:17px;letter-spacing:0;color:#f4f4ff;font-weight:800}.nm small{font-size:8.5px;letter-spacing:3.5px;color:#c9bdff;font-weight:700;margin-top:2px}
+.live{margin-left:auto;font-size:10.5px;letter-spacing:.5px;color:#7dffe0;background:#00e0b81a;border:1px solid #00e0b855;padding:4px 8px;border-radius:99px;display:flex;align-items:center;gap:5px}
+.live i{width:6px;height:6px;border-radius:50%;background:#00e0b8;box-shadow:0 0 8px #00e0b8;animation:tw 1.4s infinite}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:8px;align-items:center}
+h1{font-size:30px;line-height:1.05;font-weight:900;letter-spacing:-.5px;text-shadow:0 4px 24px #8b6bff55}
+h1 span{background:linear-gradient(90deg,#a68bff,#00e0b8,#a68bff);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 4s linear infinite}
+@keyframes flow{to{background-position:200% center}}
+.stage{perspective:700px;display:flex;justify-content:center}
+.ph{position:relative;width:132px;height:200px;border-radius:22px;background:#fff;overflow:hidden;border:4px solid #1c1c2e;
+ box-shadow:0 0 0 1px #ffffff22,0 25px 45px #000c,0 0 50px #6a3bff88;transform:rotateY(-18deg) rotateX(8deg) rotate(3deg);animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:rotateY(-12deg) rotateX(4deg) rotate(1deg) translateY(-8px)}}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,#ffffff88 45%,transparent 60%);transform:translateX(-120%);animation:glare 4.5s ease-in-out infinite}
+@keyframes glare{60%,100%{transform:translateX(120%)}}
+.hd{position:relative;background:#1f6f4a;color:#fff;font-size:11px;font-weight:800;padding:14px 9px 9px}.hd small{display:block;font-weight:400;opacity:.85;font-size:8px;margin-top:2px}
+.im{height:62px;background:linear-gradient(135deg,#f6c26b,#e2713b)}
+.ln{height:5px;background:#e8e8e8;margin:6px 9px;border-radius:3px}
+.bt{margin:8px 9px;background:#1f6f4a;color:#fff;font-size:8.5px;text-align:center;border-radius:6px;padding:6px;font-weight:700}
+p{font-size:13.5px;color:#bdbddb;line-height:1.4}
+.pl{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.c{position:relative;border-radius:16px;padding:12px;background:linear-gradient(160deg,#ffffff14,#ffffff05);border:1px solid #ffffff1f;
+ backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 1px 0 #ffffff26,0 12px 30px #0008}
+.c.h{border:1px solid transparent;background:linear-gradient(160deg,#241a55,#0c1f2a) padding-box,conic-gradient(from var(--a),#8b6bff,#00e0b8,#8b6bff22,#8b6bff) border-box;animation:spin 4s linear infinite;box-shadow:0 0 28px #6a3bff66,inset 0 1px 0 #ffffff26}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.pop{position:absolute;top:-9px;right:10px;font-size:9.5px;font-weight:800;letter-spacing:.5px;background:linear-gradient(90deg,#8b6bff,#00e0b8);color:#05050b;padding:3px 8px;border-radius:99px}
+.n{font-size:11px;color:#c9bdff;font-weight:700;letter-spacing:1.2px}
+.pr{font-size:29px;font-weight:900;text-shadow:0 2px 14px #ffffff33}.pr small{font-size:12px;color:#bdbddb;font-weight:600}
+.d{font-size:12px;color:#d4d4ec}
+.cta{position:relative;overflow:hidden;display:block;text-align:center;background:linear-gradient(90deg,#8b6bff,#00e0b8);color:#05050b;font-weight:800;font-size:15.5px;padding:15px;border-radius:14px;text-decoration:none;
+ box-shadow:0 10px 30px #6a3bff77,0 0 0 1px #ffffff33 inset;animation:pulse 2.6s ease-in-out infinite}
+.cta::after{content:"";position:absolute;top:0;left:0;width:40%;height:100%;background:linear-gradient(100deg,transparent,#ffffffaa,transparent);transform:translateX(-150%) skewX(-20deg);animation:shine 3s ease-in-out infinite}
+@keyframes shine{55%,100%{transform:translateX(350%) skewX(-20deg)}}
+@keyframes pulse{50%{box-shadow:0 10px 42px #00e0b877,0 0 0 1px #ffffff33 inset}}
+.cta:active{transform:scale(.97)}
+.f{text-align:center;font-size:11px;color:#8585a8}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.ctr{text-align:center}.ctr .b{justify-content:center}
+.mini{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}.mini span{font-size:11.5px;color:#d4d4ec;background:#ffffff0d;border:1px solid #ffffff1f;border-radius:99px;padding:5px 10px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:16px;padding:12px 14px;background:linear-gradient(160deg,#ffffff14,#ffffff05);border:1px solid #ffffff1f;box-shadow:inset 0 1px 0 #ffffff26,0 12px 30px #0008}
+.row.h{border:1px solid transparent;background:linear-gradient(160deg,#241a55,#0c1f2a) padding-box,conic-gradient(from var(--a),#8b6bff,#00e0b8,#8b6bff22,#8b6bff) border-box;animation:spin 4s linear infinite;box-shadow:0 0 28px #6a3bff66}
+.row .pr{font-size:26px}
+.sb{font-size:11px;font-weight:800;padding:8px 12px;border-radius:10px;text-decoration:none;color:#05050b;background:linear-gradient(90deg,#8b6bff,#00e0b8);white-space:nowrap}
+.sb.o{background:#ffffff14;color:#f4f4ff;border:1px solid #ffffff33}
+.big{border-radius:24px;padding:16px;background:linear-gradient(160deg,#ffffff12,#ffffff04);border:1px solid #ffffff22;box-shadow:inset 0 1px 0 #ffffff30,0 30px 60px #000a,0 0 60px #6a3bff33;display:flex;flex-direction:column;gap:12px;backdrop-filter:blur(12px)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.st{text-align:center;font-size:11px;color:#d4d4ec;line-height:1.25}.st b{display:grid;place-items:center;margin:0 auto 4px;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#8b6bff,#00e0b8);color:#05050b;font-size:12px}
+.bgph{position:absolute;right:-26px;top:58px;z-index:-1;opacity:.95}
+.sm .im{height:48px}.sm .hd small{white-space:nowrap;font-size:7px}
+.bgph .ph{width:132px;height:180px}
+
+.w{gap:20px}.nm b{font-size:24px!important}.nm small{font-size:10.5px!important;letter-spacing:4.5px!important;margin-top:4px!important}.b{gap:10px!important}
+h1{margin-top:4px}.w p{margin-top:-8px}.steps{margin-top:0!important}.pl{gap:12px;margin-top:6px}.f{margin-top:-6px}
+.bgph{top:80px!important}
+.ct{display:flex;justify-content:center;gap:8px;margin-top:-6px}.ct a{font-size:12px;font-weight:600;color:#d4d4ec;text-decoration:none;background:#ffffff0d;border:1px solid #ffffff22;border-radius:99px;padding:6px 10px;white-space:nowrap}
+.pb{display:block;text-align:center;margin-top:10px;font-size:13px;font-weight:800;padding:9px;border-radius:10px;text-decoration:none;color:#05050b;background:linear-gradient(90deg,#8b6bff,#00e0b8)}.pb.o{background:#ffffff14;color:#f4f4ff;border:1px solid #ffffff33}
+.up{display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:16px;padding:11px 14px;background:linear-gradient(160deg,#ffffff14,#ffffff05);border:1px solid #ffffff1f;box-shadow:inset 0 1px 0 #ffffff26,0 12px 30px #0008}.up .ut{font-size:15px;font-weight:700}.up .ut b{font-size:22px;font-weight:900}.up .ut small{font-size:11px;color:#bdbddb;font-weight:600}.up .pb{margin-top:0;padding:9px 14px;white-space:nowrap}
+.w{gap:14px!important}.pl{margin-top:2px!important}
+@media (max-height:740px){.star{display:none}}
+.tk{list-style:none;margin-top:4px;display:flex;flex-direction:column;gap:3px}.tk li{font-size:11.5px;color:#d4d4ec;line-height:1.25;padding-left:16px;position:relative}.tk li::before{content:"✓";position:absolute;left:0;color:#00e0b8;font-weight:900}
+.c .pr{font-size:26px!important}.c{padding:11px 12px!important}.w{gap:12px!important}.st{font-size:10.5px}.stage .ph{height:168px!important}
+.lap{position:relative;transform:perspective(800px) rotateY(-45deg) rotateX(5deg);}
+@keyframes lfloat{50%{transform:perspective(700px) rotateY(-45deg) rotateX(6deg) translateY(-5px)}}
+.lap .ex{position:absolute;top:22px;left:156px;font-size:6.5px;font-weight:800;letter-spacing:.5px;color:#fff;background:#0007;padding:2px 5px;border-radius:6px}
+.cl{stroke-dasharray:200;stroke-dashoffset:200;animation:draw 3.2s ease-out .3s infinite}
+@keyframes draw{0%{stroke-dashoffset:200}55%,100%{stroke-dashoffset:0}}
+.cd{animation:pop 3.2s ease-out .3s infinite;transform-origin:186px 57px}@keyframes pop{0%,45%{opacity:0;transform:scale(.3)}60%,100%{opacity:1;transform:scale(1)}}
+.gl{animation:lglare 4.5s ease-in-out infinite}@keyframes lglare{0%{transform:skewX(-20deg) translateX(0)}60%,100%{transform:skewX(-20deg) translateX(320px)}}
+.bgph{right:-24px!important;top:100px!important;animation:tfloat 5s ease-in-out infinite}@keyframes tfloat{50%{translate:0 -5px}}
+.bgph::before{content:"";position:absolute;inset:18% 12% 18% 18%;background:#6a3bff;filter:blur(34px);opacity:.45;z-index:-1}
+h1{letter-spacing:-1px!important}p{text-wrap:balance}.n{letter-spacing:1.4px}.f{opacity:.9}
+body{align-items:stretch!important;padding:max(18px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom))!important}
+.w{min-height:calc(100dvh - 36px);justify-content:space-between;gap:10px!important}
+.ct{margin-top:-2px!important}
+
+.sv{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.k{position:relative;border-radius:16px;padding:10px 12px;background:linear-gradient(160deg,#ffffff14,#ffffff05);border:1px solid #ffffff1f;box-shadow:inset 0 1px 0 #ffffff26,0 12px 30px #0008;display:flex;flex-direction:column;gap:4px}
+.k .ic{font-size:15px}
+.k b{font-size:15px;line-height:1.2}
+.k .pp{font-size:22px;font-weight:900}.k .pp small{font-size:11px;color:#bdbddb;font-weight:600}
+.k .dd{font-size:11.5px;color:#d4d4ec;line-height:1.3;flex:1}
+.k .pb{margin-top:4px;padding:7px}
+.k.wide{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:10px}
+.k.wide .pb{margin-top:0;padding:9px 14px;white-space:nowrap}
+.plan{border:1px solid transparent;background:linear-gradient(160deg,#241a55,#0c1f2a) padding-box,conic-gradient(from var(--a),#8b6bff,#00e0b8,#8b6bff22,#8b6bff) border-box;animation:spin 4s linear infinite;box-shadow:0 0 28px #6a3bff66,inset 0 1px 0 #ffffff26}
+.back{margin-left:auto;font-size:13px;font-weight:700;letter-spacing:0;color:#c9bdff;text-decoration:none;padding:8px 2px}
+h1.t{font-size:30px;line-height:1.05;letter-spacing:-.5px}
+.w{gap:10px!important}.k .pp{font-size:20px}
+@media (max-height:740px){.w{gap:7px!important}h1.t{font-size:25px}.w>div>p{font-size:12.5px;margin-top:3px!important}.k{padding:8px 11px!important}.k .pb{padding:6px!important}.k .pp{font-size:18px!important}.sv{gap:7px!important}.nm b{font-size:21px!important}}
+</style></head><body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="grid"></div>
+<div class="star" style="top:2%;left:18%"></div><div class="star" style="top:4%;left:72%;animation-delay:-1s"></div><div class="star" style="top:6%;left:6%;animation-delay:-2s"></div><div class="star" style="top:1.5%;left:48%;animation-delay:-.5s"></div><div class="star" style="top:96%;left:90%;animation-delay:-1.5s"></div>
+<main class="w">
+<div class="b"><svg class="hx" width="44" height="44" viewBox="0 0 50 50"><defs><linearGradient id="lgx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a68bff"/><stop offset="1" stop-color="#00e0b8"/></linearGradient></defs><path d="M25 3 45 14.5v21L25 47 5 35.5v-21z" fill="none" stroke="url(#lgx)" stroke-width="3"/><path d="M16 20h18M16 26h12M16 32h18" stroke="url(#lgx)" stroke-width="3.5" stroke-linecap="round"/></svg><span class="nm"><b>SiteFlow</b><small>SOLUTIONS</small></span><a class="back" href="./">← Back</a></div>
+<div><h1 class="t">More <span>services</span></h1><p style="margin-top:6px">Everything a local business needs to look pro and get found.</p></div>
+<div class="k wide plan"><div><div class="n">MONTHLY · BEST VALUE</div><b>Local Visibility Plan</b><div class="pp">$49<small>/mo CAD</small></div><div class="dd">Hosting &amp; updates, Google profile care, holiday updates. Cancel anytime.</div></div><a class="pb" href="https://buy.stripe.com/dRmdR942P10n4Og4fE7Vm08">Subscribe</a></div>
+<div class="sv">
+<div class="k"><b><span class="ic">🎨</span> Logo &amp; brand kit</b><div class="pp">$149<small> CAD</small></div><div class="dd">Logo, colours, fonts &amp; files</div><a class="pb" href="https://buy.stripe.com/dRm4gz42P7oLbcE6nM7Vm05">Buy now</a></div>
+<div class="k"><b><span class="ic">📅</span> Online booking setup</b><div class="pp">$69<small> CAD</small></div><div class="dd">"Book now" on your site &amp; Google</div><a class="pb" href="https://buy.stripe.com/4gM5kDdDpfVh94wbI67Vm06">Buy now</a></div>
+<div class="k"><b><span class="ic">✉️</span> Domain &amp; business email</b><div class="pp">$49<small> CAD</small></div><div class="dd">Your own .ca address &amp; email*</div><a class="pb" href="https://buy.stripe.com/6oU7sL7f1fVh80sbI67Vm07">Buy now</a></div>
+<div class="k"><b><span class="ic">📇</span> Business cards</b><div class="pp">$39<small> CAD</small></div><div class="dd">Custom design, print-ready</div><a class="pb" href="https://buy.stripe.com/cNi4gzeHt4czcgIeUi7Vm03">Buy now</a></div>
+<div class="k wide"><div><span class="ic">📰</span> <b>Flyer or poster</b><div class="dd">Custom design, print-ready files</div></div><div style="display:flex;align-items:center;gap:10px"><div class="pp">$49<small> CAD</small></div><a class="pb" href="https://buy.stripe.com/6oU3cv1UH38vdkMdQe7Vm04">Buy now</a></div></div>
+</div>
+<div class="f">*Domain &amp; email provider fees paid separately · <a href="policies.html" style="color:#c9bdff">Policies</a><br>© 2026 SiteFlow Solutions · Created by Josh Singer</div>
+</main></body></html>
